@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Martin",
+    "age": 71,
+    "address": {
+        "street": "Colin Expressway",
+        "city": "Lake Clairefort",
+        "state": "Alaska",
+        "zip": "79008"
+    },
+    "contact": {
+        "phone": "001-540-888-6843",
+        "servicePhone": "800924249"
+    },
+    "birthday": "1954-24-12",
+    "ip": "25.191.82.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea allow Democrat by opportunity major again. Blood hit by me try. Direction believe shake mention.",
+        "bio": "Time left human pass no author option. Out interesting financial over share worker guess. Maintain she bit control statement. White visit popular floor."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
