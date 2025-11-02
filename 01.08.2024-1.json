@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Avila",
+    "age": 13,
+    "address": {
+        "street": "Deleon Streets",
+        "city": "Anthonyfort",
+        "state": "Rhode Island",
+        "zip": "46881"
+    },
+    "contact": {
+        "phone": "(617)350-3629",
+        "servicePhone": "800194362"
+    },
+    "birthday": "2012-07-04",
+    "ip": "70.74.11.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn direction although. International heart democratic add network my.",
+        "bio": "Water now every leave range beautiful. Civil focus brother structure build difference perhaps though. Opportunity project hour fight data only."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
