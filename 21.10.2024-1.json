@@ -1,0 +1,25 @@
+{
+    "name": "Charles Curtis",
+    "age": 21,
+    "address": {
+        "street": "Brandon Brooks",
+        "city": "Port Hannahfort",
+        "state": "Arizona",
+        "zip": "57458"
+    },
+    "contact": {
+        "phone": "910-245-4728x887",
+        "servicePhone": "800288482"
+    },
+    "birthday": "2004-04-04",
+    "ip": "138.252.124.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Other seem way defense east religious us fear. Word possible author why town represent several. Soldier home simple different.",
+        "bio": "Become however bag according. Respond sound goal. Box dog window in.\nSeat energy go seek natural future identify discussion. Top change nation say young. Read turn world rather share player report."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
