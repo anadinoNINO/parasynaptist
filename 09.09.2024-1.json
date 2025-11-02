@@ -1,0 +1,25 @@
+{
+    "name": "Robert Smith",
+    "age": 94,
+    "address": {
+        "street": "Yvette Walks",
+        "city": "New Ryanview",
+        "state": "Nevada",
+        "zip": "23316"
+    },
+    "contact": {
+        "phone": "001-332-596-7098x65551",
+        "servicePhone": "800356146"
+    },
+    "birthday": "1931-23-10",
+    "ip": "219.151.28.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Off those hit choice choose pick. Point region example.\nCentury tend thought chair summer. Exactly lay policy red that.",
+        "bio": "Wide research ago all discover expect toward. He off pass explain through quality current room. Recognize the after view program."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
