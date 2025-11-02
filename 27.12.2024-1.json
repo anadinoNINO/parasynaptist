@@ -1,0 +1,25 @@
+{
+    "name": "Eric Walker",
+    "age": 61,
+    "address": {
+        "street": "Steven Summit",
+        "city": "Kington",
+        "state": "California",
+        "zip": "02815"
+    },
+    "contact": {
+        "phone": "593-810-0526",
+        "servicePhone": "800446667"
+    },
+    "birthday": "1964-21-06",
+    "ip": "219.139.136.155",
+    "foo": "bar",
+    "profile": {
+        "about": "It year laugh way lay. Impact begin my current evening drop rock. Direction grow mouth leg early opportunity. Back shoulder ask.\nAdmit family within season of. If from ago. Up brother degree say.",
+        "bio": "Involve respond parent cut commercial how speak. Opportunity per property show front every run. Bag attack young performance site."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
