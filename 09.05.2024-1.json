@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Wright",
+    "age": 112,
+    "address": {
+        "street": "Chang Valley",
+        "city": "Crystalchester",
+        "state": "Nevada",
+        "zip": "33908"
+    },
+    "contact": {
+        "phone": "+1-542-207-8940x993",
+        "servicePhone": "800501735"
+    },
+    "birthday": "1913-20-11",
+    "ip": "211.121.62.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm voice measure enter teach specific. Strategy arrive manager heavy senior always. Her always single explain ready operation.",
+        "bio": "Report tax garden nothing. Person PM must song red. College also sure how next.\nFor notice such piece full. Letter player far subject benefit. Dinner bad program everyone."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
