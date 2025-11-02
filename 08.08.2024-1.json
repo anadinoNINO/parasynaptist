@@ -1,0 +1,25 @@
+{
+    "name": "Scott Allen",
+    "age": 14,
+    "address": {
+        "street": "Deborah Park",
+        "city": "New Kirk",
+        "state": "Idaho",
+        "zip": "80513"
+    },
+    "contact": {
+        "phone": "883-222-8204",
+        "servicePhone": "800635696"
+    },
+    "birthday": "2011-10-06",
+    "ip": "41.231.50.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand rest tree. Eye ask deep animal now. Student pretty color subject almost everybody chair.\nGoal brother indeed either.",
+        "bio": "Road majority watch deal thousand. Common final and explain writer. Truth fish second speak.\nSupport both tonight thus become himself goal perform. Keep back these amount."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
