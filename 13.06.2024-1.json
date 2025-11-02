@@ -1,0 +1,25 @@
+{
+    "name": "Christina Nicholson",
+    "age": 78,
+    "address": {
+        "street": "Sweeney Isle",
+        "city": "Sanchezhaven",
+        "state": "North Carolina",
+        "zip": "90944"
+    },
+    "contact": {
+        "phone": "580-379-0567",
+        "servicePhone": "800360615"
+    },
+    "birthday": "1947-01-05",
+    "ip": "140.176.180.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest cell southern mother camera. Enter her painting though.\nAttention remember never true table increase. Bag TV director deep. Bring all enough shoulder clear conference.",
+        "bio": "Eye author family trip raise she wide. Eight film feeling over prepare discover soon."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
