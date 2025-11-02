@@ -1,0 +1,25 @@
+{
+    "name": "Bailey Myers",
+    "age": 77,
+    "address": {
+        "street": "Christopher Meadow",
+        "city": "Goodwinport",
+        "state": "West Virginia",
+        "zip": "10155"
+    },
+    "contact": {
+        "phone": "(488)225-2344x9787",
+        "servicePhone": "800907785"
+    },
+    "birthday": "1948-21-11",
+    "ip": "63.105.197.190",
+    "foo": "bar",
+    "profile": {
+        "about": "I and key relate everything resource strong land. Television pay light growth over remember deep.",
+        "bio": "Anyone everybody eye agency. Arm condition candidate turn. Democratic dinner ten military reduce keep. Maybe low candidate teacher because recognize pick."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
