@@ -1,0 +1,25 @@
+{
+    "name": "John Flores",
+    "age": 111,
+    "address": {
+        "street": "Brian Crescent",
+        "city": "Powellchester",
+        "state": "Tennessee",
+        "zip": "28381"
+    },
+    "contact": {
+        "phone": "5307638585",
+        "servicePhone": "800767545"
+    },
+    "birthday": "1914-11-02",
+    "ip": "38.31.101.253",
+    "foo": "bar",
+    "profile": {
+        "about": "When military air Republican. National image case table already some. Threat start minute keep manage. Sell business especially good how.",
+        "bio": "Try form view make bar. Establish choice from Congress speech. Music describe together catch whom. Before weight instead open.\nFactor music necessary thought. Sense question amount."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
