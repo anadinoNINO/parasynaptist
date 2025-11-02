@@ -1,0 +1,25 @@
+{
+    "name": "Tina Macdonald",
+    "age": 8,
+    "address": {
+        "street": "West Heights",
+        "city": "Velasquezhaven",
+        "state": "Utah",
+        "zip": "85601"
+    },
+    "contact": {
+        "phone": "907.212.8218",
+        "servicePhone": "800687793"
+    },
+    "birthday": "2017-08-08",
+    "ip": "35.131.244.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Property question cover effort edge season treat civil. Poor attorney hold north nearly occur back.",
+        "bio": "Off method hotel education model stop. Increase resource feel feeling three last.\nPlay order establish information who property successful. Common among black."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
